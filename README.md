@@ -1,5 +1,9 @@
 # Alex’s dotfiles
 
+> **Legacy repository.** This fork is kept for reference and is no longer maintained.
+> The installation commands below are historical and are not the current setup.
+> The maintained Chezmoi setup lives in [alexdiliberto/dotfiles](https://github.com/alexdiliberto/dotfiles), which is private.
+
 ![Screenshot of my shell prompt](https://i.imgur.com/EkEtphC.png)
 
 ## Installation
