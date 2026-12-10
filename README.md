@@ -1,5 +1,8 @@
 # Alex’s dotfiles
 
+> **Legacy repository.** This fork is kept for reference and is no longer maintained.
+> The installation commands below are historical and are not the current setup.
+
 ![Screenshot of my shell prompt](https://i.imgur.com/EkEtphC.png)
 
 ## Installation
